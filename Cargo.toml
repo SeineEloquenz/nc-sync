@@ -9,7 +9,7 @@ clap = { version = "4.6.7", features = ["derive", "env"] }
 dirs = "7.0.0"
 futures-util = { version = "0.3.34", default-features = false, features = ["sink"] }
 ksni = "0.3.7"
-notify = "8.2.1"
+notify = "9.0.0"
 notify-rust = { version = "4.18.2", default-features = false, features = ["z-with-tokio"] }
 oo7 = { version = "0.7.2", default-features = false, features = ["tokio", "native_crypto"] }
 reqwest = { version = "0.13.5", default-features = false, features = ["rustls-no-provider", "json", "form"] }
