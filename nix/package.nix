@@ -2,6 +2,8 @@
   lib,
   rustPlatform,
   makeWrapper,
+  aws-lc,
+  pkg-config,
   rclone,
   xdg-utils,
   src,
@@ -26,7 +28,13 @@ rustPlatform.buildRustPackage {
 
   cargoLock.lockFile = src + "/Cargo.lock";
 
-  nativeBuildInputs = [ makeWrapper ];
+  nativeBuildInputs = [
+    makeWrapper
+    pkg-config
+  ];
+
+  # the cargo setup hook makes aws-lc-sys link the system AWS-LC
+  buildInputs = [ aws-lc ];
 
   # the integration tests run real rclone between two local folders
   nativeCheckInputs = [ rclone ];

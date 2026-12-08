@@ -248,7 +248,7 @@ mod tests {
     #[tokio::test]
     async fn refused_connections_count_as_unreachable() {
         // main installs the TLS provider; another test may already have done so here
-        let _ = rustls::crypto::ring::default_provider().install_default();
+        let _ = rustls::crypto::aws_lc_rs::default_provider().install_default();
         // plain HTTP only, so no system certificates, which the Nix build sandbox lacks
         let client = Client::builder().tls_certs_only([]).build().unwrap();
         // nothing listens on port 1, so the connection is refused right away

@@ -13,7 +13,7 @@ notify = "9.0.0"
 notify-rust = { version = "4.18.2", default-features = false, features = ["z-with-tokio"] }
 oo7 = { version = "0.7.2", default-features = false, features = ["tokio", "native_crypto"] }
 reqwest = { version = "0.13.5", default-features = false, features = ["rustls-no-provider", "json", "form"] }
-rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+rustls = { version = "0.23.46", default-features = false, features = ["aws-lc-rs", "std", "tls12", "logging"] }
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
 tokio = { version = "1.54.1", features = ["rt", "macros", "process", "time", "sync", "fs", "io-util"] }
